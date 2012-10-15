@@ -25,3 +25,7 @@ One raw data file contains one dataset. The dataset is composed only of 3D coord
         ]
      }
 }` 
+
+
+##Cluster information file
+//TODO

@@ -1,8 +1,28 @@
-### You have any 3D dataset biological or not that you would like to see in your browser without having to install any program or send data to a distant server ? You cam to the right place.
+The trickiest part of using Bio3D is to generate the files that the application can read.
+The format of those files is JSON, a standard structured syntax for data widely used across the web you can lookup the [official website](http://json.org/).
 
-## What type of data can be viewed ?
-Any really, the data you have to input to the program is separated in two types of files :
-- the raw data files which contain the 3D coordinates of the data points
-- the "cluster files" which are in formation about the raw data files
+##Raw data file
+When you add a raw data file, a new Dataset section is going to be created in the "Data" panel of the application.
+One raw data file contains one dataset. The dataset is composed only of 3D coordinates (x,y,z) along with a few information about the dataset (optional name). Here what a minimal 3 points dataset file should look like :
+`{ "dataset" : {
+	"name" : "my superb dataset",
+	"points" : [
+		[
+			136.531,
+			85.449,
+			10
+		],
+		[
+			103.478,
+			130.521,
+			13
+		],
+		[
+			115.497,
+			127.516,
+			16
+		]
+	]
+}
+}`
 
-You will need to have a look at the required file structure (json) for the application to work.

@@ -4,7 +4,7 @@ The format of those files is JSON, a standard structured syntax for data widely 
 ##Raw data file
 When you add a raw data file, a new Dataset section is going to be created in the "Data" panel of the application.
 One raw data file contains one dataset. The dataset is composed only of 3D coordinates (x,y,z) along with a few information about the dataset (optional name). Here what a minimal 3 points dataset file should look like :
-  ```
+```json
 { "dataset" : {
       "name" : "my superb dataset",
         "points" : [
@@ -26,17 +26,17 @@ One raw data file contains one dataset. The dataset is composed only of 3D coord
         ]
      }
 }
-``` 
+```
 
 
-##Cluster information file
+##Cluster information files
 The cluster information file contains information about the dataset you have entered with the raw data file. There is no need to repeat the coordinates of the points, and as you can notice in the previous file, points don't have a unique ID. In fact the information you will enter in this file will have to keep the order of the points you defined in the first file.
 You can have multiple cluster sets in the same file each cluster set has a `name` and a number of categories called `numClust`. 
 For example coming back to the 3 points defined previously, say I have 
 - one clustering algorithm that put the first two together in the first cluster and the second one alone in a third cluster.
 - another clustering algorithm that put the 3 point in 3 separate clusters
 the file should look like that 
-```
+```json
 { "cluster" :
   [
     {
@@ -60,3 +60,7 @@ the file should look like that
   ]
 }
 ```
+
+
+## Do I have to put everything in two files ?
+No, you can upload separately different datasets and multiple cluster sets.

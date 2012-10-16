@@ -9,19 +9,19 @@ One raw data file contains one dataset. The dataset is composed only of 3D coord
       "name" : "my superb dataset",
         "points" : [
           [
-            136.531,
-            85.449,
-            10
+            0,
+            1,
+            1
           ],
           [
-            103.478,
-            130.521,
-            13
+            2,
+            1,
+            0
           ],
           [
-            115.497,
-            127.516,
-            16
+            3,
+            2,
+            1
           ]
         ]
      }
@@ -30,4 +30,33 @@ One raw data file contains one dataset. The dataset is composed only of 3D coord
 
 
 ##Cluster information file
-//TODO
+The cluster information file contains information about the dataset you have entered with the raw data file. There is no need to repeat the coordinates of the points, and as you can notice in the previous file, points don't have a unique ID. In fact the information you will enter in this file will have to keep the order of the points you defined in the first file.
+You can have multiple cluster sets in the same file each cluster set has a `name` and a number of categories called `numClust`. 
+For example coming back to the 3 points defined previously, say I have 
+- one clustering algorithm that put the first two together in the first cluster and the second one alone in a third cluster.
+- another clustering algorithm that put the 3 point in 3 separate clusters
+the file should look like that 
+```
+{ "cluster" :
+  [
+    {
+      "name": "clustering algo 1",
+      "numClust": "2",
+      "values": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "clustering algo 2",
+      "numClust": "3",
+      "values": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}
+```

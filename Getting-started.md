@@ -9,19 +9,19 @@ One raw data file contains one dataset. The dataset is composed only of 3D coord
       "name" : "my superb dataset",
         "points" : [
           [
-            0,
-            1,
-            1
+            0.5,
+            100,
+            -50.5
           ],
           [
-            2,
-            1,
-            0
+            200,
+            10,
+            0.0
           ],
           [
             3,
-            2,
-            1
+            250.15,
+            15
           ]
         ]
      }

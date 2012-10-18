@@ -31,7 +31,11 @@ One raw data file contains one dataset. The dataset is composed only of 3D coord
 
 ##Cluster information files
 The cluster information file contains information about the dataset you have entered with the raw data file. There is no need to repeat the coordinates of the points, and as you can notice in the previous file, points don't have a unique ID. In fact the information you will enter in this file will have to keep the order of the points you defined in the first file.
-You can have multiple cluster sets in the same file each cluster set has a `name` and a number of categories called `numClust`. 
+You can have multiple cluster sets in the same file each cluster set has : 
+- a `name` 
+- a number of categories called `numClust`
+- A list of `labels` for the clusters (optional)
+
 For example coming back to the 3 points defined previously, say I have 
 - one clustering algorithm that put the first two together in the first cluster and the second one alone in a third cluster.
 - another clustering algorithm that put the 3 point in 3 separate clusters
@@ -42,6 +46,10 @@ the file should look like that
     {
       "name": "clustering algo 1",
       "numClust": "2",
+      "labels" : [
+        "Category 1",
+        "Category 2"
+      ],
       "values": [
         1,
         1,

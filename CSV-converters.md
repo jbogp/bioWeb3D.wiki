@@ -1,5 +1,85 @@
-You can find the converters to generate Json file from CSV files :
+###CSV to dataset file
+To use the [`csv_to_dataset.pl`](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/utils/CSV_converters/csv_to_dataset.pl) converter, the input CSV file must contain only the points coordinates. Each line represents a point and the three coordinates on each line must be separated by `tabulation` characters. Example :
+```
+0.5	100	-50.5
+200	10	0.0
+3	250.15	15
+```
+The syntax to use the converter is the following :
+```
+perl csv_to_dataset.pl [csv file] [dataset name] [Chain parameter : true if the points should be linked, false otherwise]
+```
+For example, if the previous CSV file is named `example.csv`, and the points should be linked, then the command line will be:
+```
+perl csv_to_dataset.pl example.csv my_dataset true
+```
+The result file named `example.csv.json` will contain :
+```json
+{ "dataset" : {
+      "name" : "my_dataset",
+      "chain" : true,
+        "points" : [
+          [
+            0.5,
+            100,
+            -50.5
+          ],
+          [
+            200,
+            10,
+            0.0
+          ],
+          [
+            3,
+            250.15,
+            15
+          ]
+        ]
+     }
+}
+```
+Download the converter [here](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/utils/CSV_converters/csv_to_dataset.pl)
+###CSV to information layer file
+o use the [`csv_to_information_layer.pl`](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/utils/CSV_converters/csv_to_information_layer.pl) converter, each column of the CSV file should contain one information layer. The first element of each column will be the name of the information layer, and the rest of the column represents in which class each point belongs. The separation character between columns must be a `tabulation`. for example :
+```
+clustering_algo_1	clustering_algo_2
+1	1
+1	2
+2	3
+```
+The syntax to use the converter is the following :
+```
+perl csv_to_information_layer.pl [csv file]
+```
+For example if, the previous CSV file is named `example_information_layer.csv`, then the command line will be:
+```
+perl csv_to_information_layer.pl example_information_layer.csv
+```
+The result file named `example_information_layer.csv.json` will contain :
+```json
+{ "information" :
+  [
+    {
+      "name": "clustering_algo_1",
+      "numClass": "2",
+      "values": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "clustering_algo_2",
+      "numClass": "3",
+      "values": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}
+```
+Please note that at the moment it is not possible to use the `labels` property with this converter.
 
-[CSV to dataset file](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/utils/CSV_converters/csv_to_dataset.pl)
-
-[CSV to information layer](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/utils/CSV_converters/csv_to_information_layer.pl)
+[Download the converter CSV to information layer](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/utils/CSV_converters/csv_to_information_layer.pl)

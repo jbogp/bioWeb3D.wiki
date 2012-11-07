@@ -14,4 +14,6 @@ Any really, the data you have to input to the program is separated in two types 
 ## Does this application safely stores my data ?
 Don't worry about your data, it is at no time sent to any distant server. the data is read locally thanks to HTML5 FileReader() technology
 
+##I prefer CSV files to JSON, can I use them ?
+No, you can not but we provide with easy to use [converters from CSV to JSON format](https://github.com/jibooo/bio3D/wiki/CSV-converters).
 

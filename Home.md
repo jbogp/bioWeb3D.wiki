@@ -1,4 +1,4 @@
-### You have any 3D dataset biological or not that you would like to see in your browser without having to install any program or send data to a distant server ? You're to the right place.
+### You have any 3D dataset biological or not that you would like to see in your browser without having to install any program or send data to a distant server ? You're in the right place.
 
 
 ## FAQ

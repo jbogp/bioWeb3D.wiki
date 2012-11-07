@@ -2,13 +2,12 @@ The trickiest part of using Bio3D is to generate the files that the application 
 The format of those files is JSON, a standard structured syntax for data widely used across the web you can lookup the [official website](http://json.org/).
 
 ##Raw data file
-When you add a raw data file, a new Dataset section is going to be created in the "Data" panel of the application.
-One raw data file contains one dataset. The dataset is composed only of 3D coordinates (x,y,z) along with a few information about the dataset (optional name, optional "chain" boolean has to be set to true to link the points together). Here is what a minimal 3 points dataset file should look like :
+When the user adds a new _Dataset_ file, a new Dataset section is created in the "Data" panel of the application. One raw data file contains one dataset. The dataset is composed only of 3D coordinates (x,y,z) along with a small amount of additional information (e.g., an optional name, an optional "chain" that has to be set to true to link the points together). Below is an example of a minimal 3 point dataset file:
 ```json
 { "dataset" : {
       "name" : "my superb dataset",
       "chain" : true,
-        "points" : [
+      "points" : [
           [
             0.5,
             100,
@@ -31,22 +30,22 @@ One raw data file contains one dataset. The dataset is composed only of 3D coord
 
 
 ##Cluster information files
-The cluster information file contains information about the dataset you have entered with the raw data file. There is no need to repeat the coordinates of the points, and as you can notice in the previous file, points don't have a unique ID. In fact the information you will enter in this file will have to keep the order of the points you defined in the first file.
-You can have multiple cluster sets in the same file each cluster set has : 
+The _Information layer_ file contains information about the points described in the Dataset file. The information entered in this file has to be inputted in the same order as the points defined in the Dataset file. Multiple information layers can be defined in the same file as follows:: 
 - a `name` 
-- a number of categories called `numClust`
+- a number of categories called `numClass`
 - A list of `labels` for the clusters (optional)
 
-For example coming back to the 3 points defined previously, say I have 
-- one clustering algorithm that put the first two together in the first cluster and the second one alone in a third cluster.
-- another clustering algorithm that put the 3 point in 3 separate clusters
-the file should look like that 
+For example coming back to the 3 points defined previously, two information layers could correspond to:
+- one clustering algorithm that puts the first two points together in class one and the third point alone in a second class
+- a second clustering algorithm that puts each point in a separate class
+
+In this case the Information layer file would look like:
 ```json
-{ "cluster" :
+{ "information" :
   [
     {
       "name": "clustering algo 1",
-      "numClust": "2",
+      "numClass": "2",
       "labels" : [
         "Category 1",
         "Category 2"
@@ -59,7 +58,7 @@ the file should look like that
     },
     {
       "name": "clustering algo 2",
-      "numClust": "3",
+      "numClass": "3",
       "values": [
         1,
         2,
@@ -69,6 +68,26 @@ the file should look like that
   ]
 }
 ```
+
+##I use CSV files to store my data, how can I convert it to JSON?
+Much data generated in the biological sciences is stored within CSV files. Converting CSV document to the JSON format used in this application is not always trivial. In order to facilitate this process, we provide scripts written in Perl to perform the conversion. We describe hereafter the CSV formats handled by the converters.
+#CSV to dataset file
+To use the `csv_to_dataset.pl` converter, the input CSV file must contain only the points coordinates. Each line represents a point and the three coordinates on each line must be separated by `tabulation` characters. Example :
+```CSV
+0.5	100	-50.5
+200	10	0.0
+3	250.15	15
+```
+The syntax to use the converter is the following :
+```Shell
+perl csv_to_dataset.pl [csv file] [dataset name] [Chain parameter : true if the points should be linked, false otherwise]
+```
+For example, if the previous CSV file is named `example.csv`, and the points should be linked, then the command line will be:
+```Shell
+perl csv_to_dataset.pl example.csv my_dataset true
+```
+
+
 
 
 ## Do I have to put everything in two files ?

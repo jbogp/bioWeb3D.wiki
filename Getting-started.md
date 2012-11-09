@@ -1,8 +1,8 @@
 The trickiest part of using BioWeb3D is to generate the files that the application can read.
 The format of those files is JSON, a standard structured syntax for data widely used across the web you can lookup the [official website](http://json.org/).
 
-##Raw data file
-When the user adds a new _Dataset_ file, a new Dataset section is created in the "Data" panel of the application. One raw data file contains one dataset. The dataset is composed only of 3D coordinates (x,y,z) along with a small amount of additional information (e.g., an optional name, an optional "chain" that has to be set to true to link the points together). Below is an example of a minimal 3 point dataset file:
+##dataset files
+When the user adds a new _Dataset_ file, a new Dataset section is created in the "Data" panel of the application. One dataset file contains one dataset. The dataset is composed only of 3D coordinates (x,y,z) along with a small amount of additional information (e.g., an optional name, an optional "chain" that has to be set to true to link the points together). Below is an example of a minimal 3 point dataset file:
 ```json
 { "dataset" : {
       "name" : "my superb dataset",
@@ -29,7 +29,7 @@ When the user adds a new _Dataset_ file, a new Dataset section is created in the
 ```
 
 
-##Cluster information files
+##Information layer files
 The _Information layer_ file contains information about the points described in the Dataset file. The information entered in this file has to be inputted in the same order as the points defined in the Dataset file. Multiple information layers can be defined in the same file as follows:: 
 - a `name` 
 - a number of categories called `numClass`

@@ -79,5 +79,8 @@ No, you can upload separately different datasets and multiple cluster sets.
 
 ## Where can I find example files ?
 Here ! 
-- This is a dataset representing brain cell in a little worm called Platynereis : [download JSON raw data file](https://raw.github.com/jibooo/bio3D/master/test-dataset.json)
-- This is the result of a clustering to put the brain cells together at each step of the algorithm : [download JSON information file](https://raw.github.com/jibooo/bio3D/master/10Clustbeta0Rand.json)
+#dataset file :
+- This is a dataset representing brain cell in a little worm called Platynereis : [download JSON raw data file](https://raw.github.com/jibooo/bio3D/master/examples/platynereis.json)
+#information layer file
+- This is the result of a clustering to put the brain cells together at each 
+step of the algorithm : [download JSON information layer file](https://raw.github.com/jibooo/bio3D/master/examples/20Clustbeta0Rand.json)

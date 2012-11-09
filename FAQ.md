@@ -1,8 +1,3 @@
-
-
-
-## FAQ
-
 ##What do I need to do before I begin ?
 - You may want to read this short [Getting started page](https://github.com/jibooo/bioWeb3D/wiki/Getting-started)
 

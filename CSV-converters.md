@@ -1,5 +1,5 @@
 ###What are the converters for ?
-Much data generated in the biological sciences is stored within CSV files. Converting CSV document to the JSON format [used in this application](https://github.com/jibooo/bio3D/wiki/Getting-started) is not always trivial. In order to facilitate this process, we provide scripts written in Perl to perform the conversion. 
+Much data generated in the biological sciences is stored within CSV files. Converting CSV document to the JSON format [used in this application](https://github.com/jibooo/bioWeb3D/wiki/Getting-started) is not always trivial. In order to facilitate this process, we provide scripts written in Perl to perform the conversion. 
 
 ###What do you need to use these converters ?
 At the moment the converters are written in the Perl programming language, so you need Perl. If you don't have Perl yet, you can easily get it from [here](http://www.perl.org/get.html)

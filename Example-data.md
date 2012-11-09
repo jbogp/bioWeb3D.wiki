@@ -14,4 +14,4 @@ step of the algorithm : [download JSON information layer file](https://raw.githu
 This dataset contains the 3D position of each carbon atom of the main carbon chain in a protein called "Bacterial pentameric ligand-gated ion channel" (ref PDB: 3EAM). Because proteins are sequential, we set the "chain" parameter of this dataset to _true_. [Download JSON dataset file](https://raw.github.com/jibooo/bio3D/master/examples/CChain-3EAM.pdb.json)
 
 ###information layer file
-This information layer file contains the secondary structure of each of the atoms in the main carbon chain. (alpha-helix, beta-sheet or other) [Download JSON informatio layer fle](https://raw.github.com/jibooo/bio3D/master/examples/CChain-struc-3EAM.pdb.json)
+This information layer file contains the secondary structure of each of the atoms in the main carbon chain. (alpha-helix, beta-sheet or other) [Download JSON information layer fle](https://raw.github.com/jibooo/bio3D/master/examples/CChain-struc-3EAM.pdb.json)

@@ -1,7 +1,7 @@
 ##Platynereis's brain
 
 ###dataset file 
-This is a dataset representing brain cell (each point is a cell) in a little marine worm called _Platynereis dumerilii_ : [download JSON dataset file](https://raw.github.com/jibooo/bioWeb3D/master/examples/platynereis.json)
+This is a dataset representing brain cells (each point is a cell) in a little marine worm called _Platynereis dumerilii_ : [download JSON dataset file](https://raw.github.com/jibooo/bioWeb3D/master/examples/platynereis.json)
 
 ###information layer file
 This is the result of a clustering to put the brain cells together based on their gene expression patterns (DNA expression) at the first and last 

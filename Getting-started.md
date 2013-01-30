@@ -71,11 +71,11 @@ In this case the Information layer file would look like:
 
 ##I use CSV files to store my data, how can I convert it to JSON?
 Much data generated in the biological sciences is stored within CSV files. Converting CSV document to the JSON format used in this application is not always trivial. In order to facilitate this process, we provide scripts written in Perl to perform the conversion. We describe hereafter the CSV formats handled by the converters.
-See the [`CSV converters page`](https://github.com/jibooo/bioWeb3D/wiki/CSV-converters) to download the scripts
+See the [`CSV converters page`](https://github.com/jbogp/bioWeb3D/wiki/CSV-converters) to download the scripts
 
 
 ## Do I have to put everything in two files ?
 No, you can upload separately different datasets and multiple cluster sets.
 
 ## Where can I find example files ?
-[Here !](https://github.com/jibooo/bioWeb3D/wiki/Example-data)
+[Here !](https://github.com/jbogp/bioWeb3D/wiki/Example-data)

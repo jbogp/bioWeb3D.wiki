@@ -1,11 +1,11 @@
 ##What do I need to do before I begin ?
-- You may want to read this short [Getting started page](https://github.com/jibooo/bioWeb3D/wiki/Getting-started)
+- You may want to read this short [Getting started page](https://github.com/jbogp/bioWeb3D/wiki/Getting-started)
 
 ##Where can I find examples ?
-- You can find example data files [here](https://github.com/jibooo/bioWeb3D/wiki/Example-data)
+- You can find example data files [here](https://github.com/jbogp/bioWeb3D/wiki/Example-data)
 - You can see the application running directly with example datasets
-  - [3D brain of _Platynereis dumerilii_](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/?dataset=examples/platynereis.json&cluster=examples/20Clustbeta0Rand.json)
-  - [3D structure of a protein](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/?dataset=examples/CChain-3EAM.pdb.json&cluster=examples/CChain-struc-3EAM.pdb.json)
+  - [3D brain of _Platynereis dumerilii_](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/?dataset=examples/platynereis.json&cluster0=examples/20Clustbeta0Rand.json)
+  - [3D structure of a protein](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/?dataset=examples/CChain-3EAM.pdb.json&cluster0=examples/CChain-struc-3EAM.pdb.json)
 
 ## What type of data can be viewed ?
 Any really, the data you have to input to the program is separated in two types of files :
@@ -16,4 +16,4 @@ Any really, the data you have to input to the program is separated in two types 
 Don't worry about your data, it is at no time sent to any distant server. the data is read locally thanks to HTML5 FileReader() technology
 
 ##I prefer CSV files to JSON, can I use them ?
-No, you can not but we provide with easy to use [converters from CSV to JSON format](https://github.com/jibooo/bioWeb3D/wiki/CSV-converters).
+No, you can not but we provide with easy to use [converters from CSV to JSON format](https://github.com/jbogp/bioWeb3D/wiki/CSV-converters).

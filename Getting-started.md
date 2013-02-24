@@ -1,5 +1,7 @@
-The trickiest part of using BioWeb3D is to generate the files that the application can read.
-The format of those files is JSON, a standard structured syntax for data widely used across the web you can lookup the [official website](http://json.org/).
+The trickiest part of using BioWeb3D is to generate the files that the application can read (and it's not that bad !).
+The format of those files is up to you, you can choose :
+- A quick and easy approach with less options (CSV)
+- A structured approached a bit more complicated but with more options (JSON [official website](http://json.org/)).
 
 ##dataset files
 When the user adds a new _Dataset_ file, a new Dataset section is created in the "Data" panel of the application. One dataset file contains one dataset. The dataset is composed only of 3D coordinates (x,y,z) along with a small amount of additional information (e.g., an optional name, an optional "chain" that has to be set to true to link the points together). Below is an example of a minimal 3 point dataset file:

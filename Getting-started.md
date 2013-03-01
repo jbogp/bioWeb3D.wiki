@@ -80,9 +80,9 @@ In this case the Information layer file would look like:
 
 You can also input the information layer file with a CSV format. In this format each column is a different information layer. So for the same two layers as the previous JSON example, the CSV would look like :
 ```
-1	1
-1	2
-2	3
+1,1
+1,2
+2,3
 ```
 Note that you can't use the "name" or "labels" properties in CSV
 

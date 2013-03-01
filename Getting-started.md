@@ -30,6 +30,13 @@ When the user adds a new _Dataset_ file, a new Dataset section is created in the
 }
 ```
 
+You can also input you file directly in CSV if it more convenient for you. The same dataset in CSV format is :
+```
+0.5,100,-50.5
+200,10,0.0
+3,250.15,15
+```
+Note that you can't use the "name" or "chain" properties in CSV
 
 ##Information layer files
 The _Information layer_ file contains information about the points described in the Dataset file. The information entered in this file has to be inputted in the same order as the points defined in the Dataset file. Multiple information layers can be defined in the same file as follows:: 
@@ -71,9 +78,13 @@ In this case the Information layer file would look like:
 }
 ```
 
-##I use CSV files to store my data, how can I convert it to JSON?
-Much data generated in the biological sciences is stored within CSV files. Converting CSV document to the JSON format used in this application is not always trivial. In order to facilitate this process, we provide scripts written in Perl to perform the conversion. We describe hereafter the CSV formats handled by the converters.
-See the [`CSV converters page`](https://github.com/jbogp/bioWeb3D/wiki/CSV-converters) to download the scripts
+You can also input the information layer file with a CSV format. In this format each column is a different information layer. So for the same two layers as the previous JSON example, the CSV would look like :
+```
+1	1
+1	2
+2	3
+```
+Note that you can't use the "name" or "labels" properties in CSV
 
 
 ## Do I have to put everything in two files ?

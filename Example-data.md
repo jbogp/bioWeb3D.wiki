@@ -3,13 +3,13 @@
 ###dataset file 
 This is a dataset representing brain cells (each point is a cell) in a little marine worm called _Platynereis dumerilii_ : 
 - [download JSON dataset file](https://raw.github.com/jbogp/bioWeb3D/master/examples/platynereis.json)
-- [download CSV dataset file](https://raw.github.com/jbogp/bioWeb3D/master/examples/platynereisCSV.json)
+- [download CSV dataset file](https://raw.github.com/jbogp/bioWeb3D/master/examples/platynereis.csv)
 
 ###information layer file
 This is the result of a clustering to put the brain cells together based on their gene expression patterns (DNA expression) at the first and last 
 step of the algorithm : 
 - [download JSON information layer file](https://raw.github.com/jbogp/bioWeb3D/master/examples/20Clustbeta0Rand.json)
-- [download CSV information layer file](https://raw.github.com/jbogp/bioWeb3D/master/examples/20Clustbeta0RandCSV.json)
+- [download CSV information layer file](https://raw.github.com/jbogp/bioWeb3D/master/examples/20Clustbeta0Rand.csv)
 
 
 ## Ion channel protein 

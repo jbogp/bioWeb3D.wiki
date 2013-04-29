@@ -26,17 +26,18 @@ This information layer file contains the secondary structure of each of the atom
 bioWeb3D can be used for statistical analysis for instance it is very easy to visualize results of principal component analysis when 3 components are needed.
 
 ###dataset file 
-The R code to obtain these file based on R example data is :
+The R code to obtain this file based on R example data is :
 ```r
 pc <- prcomp(~ . - Species, data = iris, scale = TRUE)
 write.table(pc$x[, 1:3], "PCA.csv",col.names=FALSE,row.names=FALSE,quote=FALSE)
 ```
 
-- [download JSON dataset file](https://raw.github.com/jbogp/bioWeb3D/master/examples/platynereis.json)
-- [download CSV dataset file](https://raw.github.com/jbogp/bioWeb3D/master/examples/platynereis.csv)
+- [download CSV dataset file](https://github.com/jbogp/bioWeb3D/raw/master/examples/PCA.csv)
 
 ###information layer file
-This is the result of a clustering to put the brain cells together based on their gene expression patterns (DNA expression) at the first and last 
-step of the algorithm : 
-- [download JSON information layer file](https://raw.github.com/jbogp/bioWeb3D/master/examples/20Clustbeta0Rand.json)
-- [download CSV information layer file](https://raw.github.com/jbogp/bioWeb3D/master/examples/20Clustbeta0Rand.csv)
+The R code to obtain this file based on R example data is :
+```r
+irisColor = rep(c(1,2,3), each = 50))
+write.table(scrs, "PCA_info.csv",col.names=FALSE,row.names=FALSE,quote=FALSE)
+```
+- [download CSV information layer file](https://github.com/jbogp/bioWeb3D/blob/master/examples/PCA_info.csv)

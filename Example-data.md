@@ -37,7 +37,7 @@ write.table(pc$x[, 1:3], "PCA.csv",col.names=FALSE,row.names=FALSE,quote=FALSE)
 ###information layer file
 The R code to obtain this file based on R example data is :
 ```r
-irisColor = rep(c(1,2,3), each = 50))
-write.table(scrs, "PCA_info.csv",col.names=FALSE,row.names=FALSE,quote=FALSE)
+irisColour = rep(c(1,2,3), each = 50))
+write.table(irisColor, "PCA_info.csv",col.names=FALSE,row.names=FALSE,quote=FALSE)
 ```
 - [download CSV information layer file](https://github.com/jbogp/bioWeb3D/blob/master/examples/PCA_info.csv)

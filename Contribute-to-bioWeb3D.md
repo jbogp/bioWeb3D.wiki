@@ -9,13 +9,13 @@ Should you be interested in modifying bioWeb3D, here's a quick overview of how t
 #Index.html
 - Contains all the HTML of the project including the User Interface elements and the canvas of the 3D visualisation.
 - Contains the definition of the main objects used throughout the application
- - World : this object defines one 3D "world" in which will contain one 3D space and displayed (or not) on the screen. Each world contains an array of Dataset objects attached to it.
- - Dataset : this object defines one dataset and all the informations attached to it, the number of points, the type of dataset (chained or not) and each Dataset object contains an array of Clusterset objects.
- - Clusterset : this object defines one information file, meaning a series of value and labels used to colour the points defined in one Dataset.
+ - `World` : this object defines one 3D "world" in which will contain one 3D space and displayed (or not) on the screen. Each world contains an array of `Dataset` objects attached to it.
+ - `Dataset` : this object defines one dataset and all the informations attached to it, the number of points, the type of dataset (chained or not) and each `Dataset` object contains an array of `Clusterset` objects.
+ - `Clusterset` : this object defines one information file, meaning a series of value and labels used to colour the points defined in one `Dataset`.
 
 The logical link between those 3 object types is: 
- - Many to Many between World and Dataset meaning that several Dataset objects can be attached to several World objects (and reciprocally). 
- - One to Many between Dataset and Clusterset meaning that one Dataset object can be linked to several Clusterset objects but one Clusterset can only be in one Dataset.
+ - Many to Many between `World` and `Dataset` meaning that several `Dataset` objects can be attached to several `World` objects (and reciprocally). 
+ - One to Many between `Dataset` and `Clusterset` meaning that one `Dataset` object can be linked to several `Clusterset` objects but one `Clusterset` can only be in one `Dataset`.
 
 #js source files
 The following Javascript files are located under the js folder at the root of the project.

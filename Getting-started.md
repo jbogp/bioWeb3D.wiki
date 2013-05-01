@@ -148,3 +148,6 @@ No, you can upload separately different datasets and multiple cluster sets.
 
 ## Where can I find example files ?
 [Here !](https://github.com/jbogp/bioWeb3D/wiki/Example-data)
+
+## Contribute to bioWeb3D
+You like bioWeb3D and want to make it better? Check out the page [HOWTO Contribute to bioWeb3D](https://github.com/jbogp/bioWeb3D/wiki/Contribute-to-bioWeb3D)

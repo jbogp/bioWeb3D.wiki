@@ -18,6 +18,9 @@ Remember, you can input any 3D dataset for a quick and interactive visualization
 
 If that's not enough, if you find a bug or if you have any improvement suggestion, please submit an [issue report here](https://github.com/jbogp/bioWeb3D/issues)
 
+## Contribute to bioWeb3D
+You like bioWeb3D and want to make it better? Check out the page [HOWTO Contribute to bioWeb3D](https://github.com/jbogp/bioWeb3D/wiki/Contribute-to-bioWeb3D)
+
 
 ## Motivation
 Visualisation is a key feature in the analysis of large biological datasets, especially when analysing organized structures with distinct sub-clusters (Rubel _et al._, 2010). This is particularly important when analysing 3-Dimensional (3D) datasets, which is becoming more and more common. While various visualisation tools have been developed, they have typically been available via a locally installed piece of software such as Arena3D (Pavlopoulos _et al._,2008),  3D Genome Tuner (Wang _et al._, 2009), the Allen Brain Atlas (Lein _et al._, 2007) or Cytoscape (Shannon _et al._, 2003). Other 3D visualisation tools have been built online and are accessible through the browser directly, such as AstexViewer (Hartshorn _et al._, 2002), which is utilised by the Protein Databank Europe via a Java Applet. More recently, visualisation tools developed using HTML5/WebGL capabilities have been described, although they have focused on very specific applications, such as analysing radiology data  (Kulkarni _et al._, 2012). However, no tool has allowed biologists to view their own 3D data directly online in an easy, fast, secure and interactive way. Using webGL and the JavaScript 3D library [Three.js](https://github.com/mrdoob/three.js/), bioWeb3D aims to be a simple, generic, tool for visualising such data.

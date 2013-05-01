@@ -1,7 +1,8 @@
 The trickiest part of using BioWeb3D is to generate the files that the application can read (and it's not that bad !).
 The format of those files is up to you, you can choose :
-- A quick and easy approach with less options (CSV)
+- A quick and easy approach with less options (CSV).
 - A structured approached a bit more complicated but with more options (JSON [official website](http://json.org/)).
+- Another option to input structured data is to use XML ([official website](http://www.w3.org/XML/)) 
 
 ##dataset files
 When the user adds a new _Dataset_ file, a new Dataset section is created in the "Data" panel of the application. One dataset file contains one dataset. The dataset is composed only of 3D coordinates (x,y,z) along with a small amount of additional information (e.g., an optional name, an optional "chain" that has to be set to true to link the points together). Below is an example of a minimal 3 point dataset file:
@@ -28,6 +29,33 @@ When the user adds a new _Dataset_ file, a new Dataset section is created in the
         ]
      }
 }
+```
+The exact equivalent of the previous Json file translated in XML will be :
+```xml
+<?xml version="1.0" ?>
+<dataset>
+	<name>my superb dataset</name>	
+	<chain>true</chain>
+	<points>
+		<point>
+			<x>0.5</x>
+			<y>100</y>
+			<z>-50.5</z>
+		</point>
+
+		<point>
+			<x>200</x>
+			<y>10</y>
+			<z>0.0</z>
+		</point>
+
+		<point>
+			<x>3</x>
+			<y>250.15</y>
+			<z>15</z>
+		</point>
+	</points>
+</dataset>
 ```
 
 You can also input you file directly in CSV if it more convenient for you. The same dataset in CSV format is :
@@ -76,6 +104,34 @@ In this case the Information layer file would look like:
     }
   ]
 }
+```
+The exact equivalent of the previous Json file translated in XML will be :
+```xml
+<?xml version="1.0" ?>
+<information>
+	<set>
+		<name>Clustering Algo 1</name>
+		<numClass>2</numClass>
+		<labels>
+			<label>Category 1</label>
+			<label>Category 2</label>
+		</labels>
+		<values>
+			<value>1</value>
+			<value>1</value>
+			<value>2</value>
+		</values>
+	</set>
+	<set>
+		<name>Clustering Algo 2</name>
+		<numClass>3</numClass>
+		<values>
+			<value>1</value>
+			<value>2</value>
+			<value>3</value>
+		</values>
+	</set>
+</information>
 ```
 
 You can also input the information layer file with a CSV format. In this format each column is a different information layer. So for the same two layers as the previous JSON example, the CSV would look like :

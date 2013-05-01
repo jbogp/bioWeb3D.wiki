@@ -1,7 +1,7 @@
 BioWeb3D an HTML5 visualization tool for biological datasets
 =========================================================
 ##What does it do ?
-`bioWeb3D` is an HTML5/webGL based 3D visualisation tool has been developed to allow biologists to quickly and easily view interactive and customizable three dimensional representations of their data along with multiple layers of information. Using the WebGL library Three.js written in Javascript, bioWeb3D allows the simultaneous visualisation of multiple large datasets inputted via a simple JSON file, which can be read and analysed locally thanks to HTML5 capabilities.
+`bioWeb3D` is an HTML5/webGL based 3D visualisation tool has been developed to allow biologists to quickly and easily view interactive and customizable three dimensional representations of their data along with multiple layers of information. Using the WebGL library Three.js written in Javascript, bioWeb3D allows the simultaneous visualisation of multiple large datasets inputted via JSON, XML or CSV files, which can be read and analysed locally thanks to HTML5 capabilities.
 
 ##Test it live now
 **Test the application in one click**

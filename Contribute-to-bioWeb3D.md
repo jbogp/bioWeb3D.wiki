@@ -2,7 +2,7 @@
 bioWeb3D as it stands includes only basic tools to visualise 3D datasets. Users with more advanced needs who wish to visualise data in the browser can easily copy bioWeb3D (see "Fork" button a the top right of the page) into their own separate project.
 
 ###Contributing to bioWeb3D
-As a fully open source software, bioWeb3D welcomes eventual contributors to add relevant functions to the program. To do so, one should first clone a local, do the modifications/additions then push them to create a pull request that I will be able to review and to discuss within the "Issues" section of this project.
+As a fully open source software, bioWeb3D welcomes eventual contributors to add relevant functions to the program. To do so, one should first clone a local copy of the repository, do the modifications/additions then push them to create a pull request that I will be able to review and to discuss within the "Issues" section of this project.
 
 ##A few words on how the code is organized
 Should you be interested in modifying bioWeb3D, here's a quick overview of how the code is structured.

@@ -4,7 +4,7 @@ The format of those files is up to you, you can choose :
 - A structured approached a bit more complicated but with more options (JSON [official website](http://json.org/)).
 - Another option to input structured data is to use XML ([official website](http://www.w3.org/XML/)) 
 
-##dataset files
+## dataset files
 When the user adds a new _Dataset_ file, a new Dataset section is created in the "Data" panel of the application. One dataset file contains one dataset. The dataset is composed only of 3D coordinates (x,y,z) along with a small amount of additional information (e.g., an optional name, an optional "chain" that has to be set to true to link the points together). Below is an example of a minimal 3 point dataset file:
 ```json
 { "dataset" : {
@@ -66,7 +66,7 @@ You can also input you file directly in CSV if it more convenient for you. The s
 ```
 Note that you can't use the "name" or "chain" properties in CSV
 
-##Information layer files
+## Information layer files
 The _Information layer_ file contains information about the points described in the Dataset file. The information entered in this file has to be inputted in the same order as the points defined in the Dataset file. Multiple information layers can be defined in the same file as follows:: 
 - a `name` 
 - a number of categories called `numClass`

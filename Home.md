@@ -6,12 +6,12 @@ BioWeb3D an HTML5 visualization tool for biological datasets
 ## Test it live now
 **Test the application in one click**
 
-- **[Single cell level brain of the marine worm Plateynereis dumerilii with clustered functional areas](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/?dataset=examples/platynereis.json&cluster0=examples/20Clustbeta0Rand.json)**
+- **[Single cell level brain of the marine worm Plateynereis dumerilii with clustered functional areas](http://www.gribaudo-vandamme.com/bioWeb3D/?dataset=examples/platynereis.json&cluter=examples/20Clustbeta0Rand.json)**
 
-[![Plateynereis dumerilii's brain](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/paper/Supp_fig3.png "Plateynereis dumerilii's brain")](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/?dataset=examples/platynereis.json&cluster0=examples/20Clustbeta0Rand.json)
-- **[Main carbon chain of a bacterial pentameric ligand-gated ion channel (protein) with beta structure highlighted](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/?dataset=examples/CChain-3EAM.pdb.json&cluster0=examples/CChain-struc-3EAM.pdb.json)**
+[![Plateynereis dumerilii's brain](http://www.gribaudo-vandamme.com/bioWeb3D/paper/Supp_fig3.png "Plateynereis dumerilii's brain")](http://www.gribaudo-vandamme.com/bioWeb3D/?dataset=examples/platynereis.json&cluter=examples/20Clustbeta0Rand.json)
+- **[Main carbon chain of a bacterial pentameric ligand-gated ion channel (protein) with beta structure highlighted](http://www.gribaudo-vandamme.com/bioWeb3D/?dataset=examples/CChain-3EAM.pdb.json&cluter=examples/CChain-struc-3EAM.pdb.json)**
 
-[![Main carbon chain of a bacterial pentameric ligand-gated ion channel (protein)](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/paper/Supp_fig2.png "Main carbon chain of a bacterial pentameric ligand-gated ion channel (protein)")](http://www.ebi.ac.uk/~jbpettit/bioWeb3D/?dataset=examples/CChain-3EAM.pdb.json&cluster0=examples/CChain-struc-3EAM.pdb.json)
+[![Main carbon chain of a bacterial pentameric ligand-gated ion channel (protein)](http://www.gribaudo-vandamme.com/bioWeb3D/paper/Supp_fig2.png "Main carbon chain of a bacterial pentameric ligand-gated ion channel (protein)")](http://www.gribaudo-vandamme.com/bioWeb3D/?dataset=examples/CChain-3EAM.pdb.json&cluter=examples/CChain-struc-3EAM.pdb.json)
 
 ## Get started
 Remember, you can input any 3D dataset for a quick and interactive visualization ! **Want to visualize your data in bioWeb3D ? You should look up the [FAQ](https://github.com/jbogp/bioWeb3D/wiki/FAQ) and the [Getting started page](https://github.com/jbogp/bioWeb3D/wiki/Getting-started)** 
